@@ -1,0 +1,11 @@
+# Google OAuth 認証情報（リポジトリに含めない）
+credentials.json
+token.json
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
